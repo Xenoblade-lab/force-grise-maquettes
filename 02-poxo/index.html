@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Force Grise — Campagne citoyenne · Kinshasa, RDC</title>
+  <meta name="description" content="Force Grise : mouvement politique créatif pour une République démocratique, juste et souveraine. Kinshasa et partout en RDC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,500;0,600;0,700;1,500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#accueil">Aller au contenu</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- 1. HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#accueil" class="logo">
+        <span class="logo-mark" aria-hidden="true">FG</span>
+        <span class="logo-text">Force Grise</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <a href="#mission">Mission</a>
+        <a href="#actions">Actions</a>
+        <a href="#evenements">Événements</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#actualites">Actualités</a>
+        <a href="#adhesion" class="btn btn-coral btn-sm">Adhérer</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMobile" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="navMobile" aria-label="Navigation mobile" hidden>
+      <a href="#mission">Mission</a>
+      <a href="#actions">Actions</a>
+      <a href="#evenements">Événements</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#actualites">Actualités</a>
+      <a href="#adhesion" class="nav-mobile-cta">Adhérer</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. HERO ASYMÉTRIQUE -->
+    <section class="hero" id="accueil">
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-bg img-zoom">
+          <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1920&q=80" alt="" width="1920" height="1080" fetchpriority="high">
+        </div>
+        <div class="hero-overlay"></div>
+        <figure class="hero-overlap img-zoom">
+          <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=900&q=80" alt="" width="900" height="1100">
+        </figure>
+      </div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow" data-reveal>Kinshasa · République démocratique du Congo</p>
+        <p class="hero-brand" data-reveal>FORCE GRISE</p>
+        <h1 class="hero-title" data-reveal>La force qui<br>reconstruit<br>la République.</h1>
+        <p class="hero-lead" data-reveal>
+          Mouvement citoyen pour une RDC juste, souveraine et tournée vers sa jeunesse — des rues de Kinshasa jusqu’aux provinces.
+        </p>
+        <div class="hero-ctas" data-reveal>
+          <a href="#adhesion" class="btn btn-coral">Rejoindre le mouvement</a>
+          <a href="#mission" class="btn btn-ghost">Notre mission</a>
+        </div>
+      </div>
+      <a href="#mission" class="hero-scroll" aria-label="Descendre vers la mission">
+        <span>Scroll</span>
+        <span class="hero-scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- 3. MISSION — tuiles icône + image -->
+    <section class="section mission" id="mission">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Notre boussole</p>
+          <h2>Mission</h2>
+          <p class="section-lead">Trois piliers pour transformer l’État et redonner confiance aux Congolaises et Congolais.</p>
+        </div>
+        <div class="mission-grid">
+          <article class="mission-tile" data-reveal>
+            <div class="mission-tile-img img-zoom">
+              <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=800&q=80" alt="Citoyens réunis autour d’un discours public" width="800" height="600">
+            </div>
+            <div class="mission-tile-body">
+              <span class="mission-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none"><path d="M20 4l3 9h9l-7 5 3 9-8-6-8 6 3-9-7-5h9l3-9z" stroke="currentColor" stroke-width="2"/></svg>
+              </span>
+              <h3>Souveraineté</h3>
+              <p>Défendre les intérêts stratégiques de la RDC, protéger nos ressources et affirmer une diplomatie digne.</p>
+            </div>
+          </article>
+          <article class="mission-tile" data-reveal>
+            <div class="mission-tile-img img-zoom">
+              <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80" alt="Communauté engagée pour la solidarité" width="800" height="600">
+            </div>
+            <div class="mission-tile-body">
+              <span class="mission-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="14" r="6" stroke="currentColor" stroke-width="2"/><path d="M8 34c2-8 8-12 12-12s10 4 12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              <h3>Dignité</h3>
+              <p>Services publics fiables à Kinshasa comme en province : santé, éducation, sécurité et accès à l’eau.</p>
+            </div>
+          </article>
+          <article class="mission-tile" data-reveal>
+            <div class="mission-tile-img img-zoom">
+              <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="Volontaires en action sur le terrain" width="800" height="600">
+            </div>
+            <div class="mission-tile-body">
+              <span class="mission-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none"><rect x="8" y="10" width="24" height="20" rx="2" stroke="currentColor" stroke-width="2"/><path d="M14 18h12M14 24h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              <h3>Responsabilité</h3>
+              <p>Transparence dans la gestion publique et comptes rendus aux citoyens, sans exception ni privilège.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ACTIONS / PROGRAMME — 4 panneaux image -->
+    <section class="section actions" id="actions">
+      <div class="container">
+        <div class="section-head section-head-light" data-reveal>
+          <p class="eyebrow">Programme</p>
+          <h2>Nos actions</h2>
+          <p class="section-lead">Quatre chantiers prioritaires pour une République qui avance.</p>
+        </div>
+        <div class="actions-grid">
+          <a href="#adhesion" class="action-panel" data-reveal>
+            <div class="action-panel-img img-zoom">
+              <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80" alt="Institutions et État de droit" width="900" height="700">
+            </div>
+            <div class="action-panel-content">
+              <span class="action-num">01</span>
+              <h3>État de droit</h3>
+              <p>Justice indépendante, administration moderne, lutte contre la corruption.</p>
+            </div>
+          </a>
+          <a href="#adhesion" class="action-panel" data-reveal>
+            <div class="action-panel-img img-zoom">
+              <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80" alt="Économie et emploi digne" width="900" height="700">
+            </div>
+            <div class="action-panel-content">
+              <span class="action-num">02</span>
+              <h3>Économie & emploi</h3>
+              <p>Valoriser le potentiel minier et agricole, soutenir les PME kinoises.</p>
+            </div>
+          </a>
+          <a href="#adhesion" class="action-panel" data-reveal>
+            <div class="action-panel-img img-zoom">
+              <img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?auto=format&fit=crop&w=900&q=80" alt="Jeunesse et éducation" width="900" height="700">
+            </div>
+            <div class="action-panel-content">
+              <span class="action-num">03</span>
+              <h3>Jeunesse & éducation</h3>
+              <p>Formation, opportunités et voix pour la génération qui construira demain.</p>
+            </div>
+          </a>
+          <a href="#adhesion" class="action-panel" data-reveal>
+            <div class="action-panel-img img-zoom">
+              <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=900&q=80" alt="Paix et cohésion nationale" width="900" height="700">
+            </div>
+            <div class="action-panel-content">
+              <span class="action-num">04</span>
+              <h3>Paix & cohésion</h3>
+              <p>Unité nationale, sécurité des communautés et dialogue inclusif.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. VOLUNTEER CTA BANNER -->
+    <section class="volunteer" id="benevolat" aria-labelledby="volunteer-title">
+      <div class="volunteer-bg img-zoom" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1600&q=80" alt="" width="1600" height="900">
+      </div>
+      <div class="volunteer-overlay"></div>
+      <div class="container volunteer-inner" data-reveal>
+        <p class="eyebrow">Engagement</p>
+        <h2 id="volunteer-title">Devenez volontaire<br>à Kinshasa</h2>
+        <p>Portez la campagne dans votre quartier, organisez des causeries, mobilisez vos proches. Chaque voix compte pour Force Grise.</p>
+        <a href="#adhesion" class="btn btn-coral">Je m’engage</a>
+      </div>
+    </section>
+
+    <!-- 6. EVENTS TIMELINE -->
+    <section class="section events" id="evenements">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Agenda</p>
+          <h2>Événements</h2>
+          <p class="section-lead">Retrouvez-nous sur le terrain — meetings, forums et actions citoyennes.</p>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-photo img-zoom">
+              <img src="https://images.unsplash.com/photo-1511632765486-a01980e01aed?auto=format&fit=crop&w=700&q=80" alt="Meeting populaire à Gombe" width="700" height="500">
+            </div>
+            <div class="timeline-body">
+              <time datetime="2026-03-15">15 mars 2026</time>
+              <h3>Meeting populaire — Gombe</h3>
+              <p>Lancement officiel de la campagne Force Grise sur le boulevard du 30 Juin. Discours, témoignages et stand d’adhésion.</p>
+              <span class="timeline-place">Kinshasa · Gombe</span>
+            </div>
+          </li>
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-photo img-zoom">
+              <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=700&q=80" alt="Forum jeunesse Université de Kinshasa" width="700" height="500">
+            </div>
+            <div class="timeline-body">
+              <time datetime="2026-03-28">28 mars 2026</time>
+              <h3>Forum jeunesse — UNIKIN</h3>
+              <p>Débat ouvert sur l’emploi, l’éducation et la place des jeunes dans la gouvernance congolaise.</p>
+              <span class="timeline-place">Kinshasa · Lemba</span>
+            </div>
+          </li>
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-photo img-zoom">
+              <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=700&q=80" alt="Caravane citoyenne Limete" width="700" height="500">
+            </div>
+            <div class="timeline-body">
+              <time datetime="2026-04-10">10 avril 2026</time>
+              <h3>Caravane citoyenne — Limete</h3>
+              <p>Porte-à-porte, écoute des habitants et distribution du programme Force Grise dans les communes populaires.</p>
+              <span class="timeline-place">Kinshasa · Limete</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 7. GALLERY STRIP -->
+    <section class="section gallery" id="galerie">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Sur le terrain</p>
+          <h2>Galerie</h2>
+        </div>
+        <div class="gallery-masonry" data-reveal>
+          <figure class="gallery-item gallery-tall img-zoom">
+            <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=80" alt="Paysage et communautés d’Afrique centrale" width="800" height="1000">
+          </figure>
+          <figure class="gallery-item img-zoom">
+            <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=700&q=80" alt="Mobilisation communautaire" width="700" height="500">
+          </figure>
+          <figure class="gallery-item img-zoom">
+            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=700&q=80" alt="Solidarité et engagement collectif" width="700" height="500">
+          </figure>
+          <figure class="gallery-item gallery-wide img-zoom">
+            <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1000&q=80" alt="Rassemblement politique" width="1000" height="600">
+          </figure>
+          <figure class="gallery-item img-zoom">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=700&q=80" alt="Aide humanitaire et communauté" width="700" height="500">
+          </figure>
+          <figure class="gallery-item img-zoom">
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01aed?auto=format&fit=crop&w=700&q=80" alt="Réunion citoyenne" width="700" height="500">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. NEWS CARDS -->
+    <section class="section news" id="actualites">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Presse</p>
+          <h2>Actualités</h2>
+          <p class="section-lead">Ce qui bouge dans le mouvement Force Grise.</p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card" data-reveal>
+            <div class="news-card-img img-zoom">
+              <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=80" alt="Annonce du programme Force Grise" width="800" height="520">
+            </div>
+            <div class="news-card-body">
+              <time datetime="2026-02-20">20 fév. 2026</time>
+              <h3>Force Grise dévoile son programme à Kinshasa</h3>
+              <p>Quatre axes prioritaires pour une République digne, présentés devant militants et partenaires civils.</p>
+              <a href="#adhesion" class="news-link">Lire la suite</a>
+            </div>
+          </article>
+          <article class="news-card" data-reveal>
+            <div class="news-card-img img-zoom">
+              <img src="https://images.unsplash.com/photo-1529156066410-0ac812f0ea69?auto=format&fit=crop&w=800&q=80" alt="Formation des volontaires" width="800" height="520">
+            </div>
+            <div class="news-card-body">
+              <time datetime="2026-02-08">8 fév. 2026</time>
+              <h3>Formation des volontaires — session Gombe</h3>
+              <p>Plus de 200 jeunes formés au porte-à-porte, à l’écoute citoyenne et à l’organisation de cellule.</p>
+              <a href="#adhesion" class="news-link">Lire la suite</a>
+            </div>
+          </article>
+          <article class="news-card" data-reveal>
+            <div class="news-card-img img-zoom">
+              <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&w=800&q=80" alt="Alliance pour la jeunesse congolaise" width="800" height="520">
+            </div>
+            <div class="news-card-body">
+              <time datetime="2026-01-22">22 jan. 2026</time>
+              <h3>Alliance pour la jeunesse congolaise</h3>
+              <p>Partenariat avec des associations kinoises pour l’emploi des jeunes et l’accès à la formation.</p>
+              <a href="#adhesion" class="news-link">Lire la suite</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. JOIN FORM -->
+    <section class="section join" id="adhesion">
+      <div class="container join-layout">
+        <div class="join-copy" data-reveal>
+          <p class="eyebrow">Adhésion</p>
+          <h2>Rejoignez<br>Force Grise</h2>
+          <p>Inscrivez-vous pour recevoir les convocations, le programme et les outils de campagne. Kinshasa et toutes les provinces.</p>
+          <ul class="join-perks">
+            <li>Carte de membre numérique</li>
+            <li>Accès aux réunions de cellule</li>
+            <li>Alertes événements locaux</li>
+          </ul>
+        </div>
+        <form class="join-form" id="joinForm" data-reveal novalidate>
+          <div class="form-row">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" required autocomplete="name" placeholder="Ex. Amina Kabongo">
+          </div>
+          <div class="form-row">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="vous@exemple.cd">
+          </div>
+          <div class="form-row">
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" name="telephone" autocomplete="tel" placeholder="+243 …">
+          </div>
+          <div class="form-row">
+            <label for="commune">Commune / ville</label>
+            <input type="text" id="commune" name="commune" required placeholder="Ex. Kinshasa — Ngaliema">
+          </div>
+          <div class="form-row">
+            <label for="message">Message <span class="optional">(optionnel)</span></label>
+            <textarea id="message" name="message" rows="3" placeholder="Pourquoi vous engagez-vous ?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-coral btn-block">Envoyer ma demande</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#accueil" class="logo">
+          <span class="logo-mark" aria-hidden="true">FG</span>
+          <span class="logo-text">Force Grise</span>
+        </a>
+        <p>Parti politique engagé pour une République démocratique du Congo digne, juste et prospère.</p>
+      </div>
+      <div class="footer-nav">
+        <h3>Navigation</h3>
+        <a href="#mission">Mission</a>
+        <a href="#actions">Actions</a>
+        <a href="#evenements">Événements</a>
+        <a href="#actualites">Actualités</a>
+        <a href="#adhesion">Adhérer</a>
+      </div>
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>Avenue du Commerce<br>Gombe, Kinshasa<br>République démocratique du Congo</p>
+        <a href="mailto:contact@forcegrise.cd">contact@forcegrise.cd</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Force Grise · Kinshasa, RDC</p>
+      <p class="footer-tagline">La force qui reconstruit la République.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

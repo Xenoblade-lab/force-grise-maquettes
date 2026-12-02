@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Force Grise — Choix de direction visuelle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0b1f3a;
+      --gold: #b8963e;
+      --soft: #f5f3ee;
+      --muted: #5c6570;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Source Sans 3", system-ui, sans-serif;
+      background: var(--soft);
+      color: var(--navy);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    .wrap {
+      width: min(1100px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 3rem 0 4rem;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2.75rem;
+    }
+    .brand {
+      font-family: "Libre Baskerville", Georgia, serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      font-family: "Libre Baskerville", Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(1.7rem, 4vw, 2.4rem);
+      letter-spacing: -0.01em;
+      margin-bottom: 0.85rem;
+    }
+    .lead {
+      max-width: 38rem;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+    a.card {
+      display: block;
+      background: var(--white);
+      border: 1px solid rgba(11, 31, 58, 0.08);
+      border-radius: 10px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 10px 30px rgba(11, 31, 58, 0.06);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    a.card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(11, 31, 58, 0.12);
+    }
+    .swatch {
+      height: 110px;
+      display: flex;
+      align-items: flex-end;
+      padding: 1rem;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
+    }
+    .s1 { background: linear-gradient(135deg, #0b1f3a, #b8963e); }
+    .s2 { background: linear-gradient(135deg, #12182b, #e85d4c); }
+    .s3 { background: linear-gradient(135deg, #3d5a80, #f66b8e); }
+    .s4 { background: linear-gradient(135deg, #0a1628, #b91c1c); }
+    .s5 { background: linear-gradient(135deg, #1a2332, #1f6b4a); }
+    .body {
+      padding: 1.15rem 1.2rem 1.35rem;
+    }
+    .body h2 {
+      font-family: "Libre Baskerville", Georgia, serif;
+      font-weight: 400;
+      font-size: 1.25rem;
+      margin-bottom: 0.35rem;
+    }
+    .body p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 0.9rem;
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--navy);
+    }
+    .cta span { color: var(--gold); }
+    footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="brand">FORCE GRISE</p>
+      <h1>Choisissez la direction visuelle du site</h1>
+      <p class="lead">Cinq propositions inspirées de templates politiques professionnels. Ouvrez chaque maquette, comparez, puis indiquez celle à retenir.</p>
+    </header>
+
+    <div class="grid">
+      <a class="card" href="./01-statecraft/">
+        <div class="swatch s1">01 · STATECRAFT</div>
+        <div class="body">
+          <h2>Institutionnel navy / or</h2>
+          <p>Ton sérieux et crédible, idéal pour une image de parti établi.</p>
+          <div class="cta">Voir la maquette <span>→</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="./02-poxo/">
+        <div class="swatch s2">02 · POXO</div>
+        <div class="body">
+          <h2>Campagne dynamique</h2>
+          <p>Énergie terrain, galerie et appels à l’action très visibles.</p>
+          <div class="cta">Voir la maquette <span>→</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="./03-pily/">
+        <div class="swatch s3">03 · PILY</div>
+        <div class="body">
+          <h2>Campagne photo moderne</h2>
+          <p>Structure type Envato : ticker, dons, leader, actus riches en images.</p>
+          <div class="cta">Voir la maquette <span>→</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="./04-politixy/">
+        <div class="swatch s4">04 · POLITIXY</div>
+        <div class="body">
+          <h2>Électoral énergique</h2>
+          <p>Slider hero, countdown meeting, style campagne intensive.</p>
+          <div class="cta">Voir la maquette <span>→</span></div>
+        </div>
+      </a>
+
+      <a class="card" href="./05-polite/">
+        <div class="swatch s5">05 · POLITE</div>
+        <div class="body">
+          <h2>Clean minimal</h2>
+          <p>Layout aéré, galerie et équipe — lecture calme et claire.</p>
+          <div class="cta">Voir la maquette <span>→</span></div>
+        </div>
+      </a>
+    </div>
+
+    <footer>
+      Maquettes de prévisualisation — Force Grise · Vogel Kiketa
+    </footer>
+  </div>
+</body>
+</html>

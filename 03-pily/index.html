@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Force Grise — Parti politique moderne à Kinshasa. Mission, vision et engagement pour la République démocratique du Congo." />
+  <title>Force Grise — Campagne politique · Kinshasa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- 1. Top ticker -->
+  <div class="top-ticker" role="region" aria-label="Fil d'actualité">
+    <div class="container ticker-inner">
+      <div class="ticker-news">
+        <span class="ticker-label">À la une</span>
+        <p class="ticker-text">Force Grise lance sa caravane citoyenne à Kinshasa — rejoignez le mouvement pour une République digne.</p>
+      </div>
+      <div class="ticker-social">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"/></svg></a>
+        <a href="#" aria-label="Twitter / X"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M18.2 2H21l-6.6 7.5L22 22h-6.8l-4.5-6.4L5.3 22H2.5l7-8L2 2h7l4.1 5.8L18.2 2zm-1.2 18h1.9L7.1 4H5.1l11.9 16z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zm5.5-3.3a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M23 12.2s0-3.4-.4-5c-.2-1.1-1.1-2-2.2-2.2C18.2 4.5 12 4.5 12 4.5s-6.2 0-8.4.5C2.5 5.2 1.6 6.1 1.4 7.2.9 9 .9 12.2.9 12.2s0 3.4.5 5c.2 1.1 1.1 2 2.2 2.2 2.2.5 8.4.5 8.4.5s6.2 0 8.4-.5c1.1-.2 2-1.1 2.2-2.2.4-1.6.4-5 .4-5zM9.8 15.5v-6.6l6.3 3.3-6.3 3.3z"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Navbar -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Force Grise — Accueil">
+        <span class="logo-mark" aria-hidden="true">FG</span>
+        <span class="logo-text">
+          <strong>FORCE GRISE</strong>
+          <small>Parti politique · Kinshasa</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Navigation principale">
+        <a href="#top">Accueil</a>
+        <a href="#mission">Mission</a>
+        <a href="#contribuer">Contribuer</a>
+        <a href="#leader">Direction</a>
+        <a href="#ideologie">Idéologie</a>
+        <a href="#evenements">Événements</a>
+        <a href="#actualites">Actualités</a>
+        <a href="#rejoindre" class="nav-link-soft">Nous rejoindre</a>
+        <a href="#adherer" class="btn btn-donate">Adhérer</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Basculer clair / sombre" title="Thème">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 1 1 9.5 3a7 7 0 0 0 11.5 11.5z"/></svg>
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. Hero -->
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=1920&q=80" alt="" width="1920" height="1080" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Kinshasa · République démocratique du Congo</p>
+        <h1 id="hero-title">Ensemble, construisons une Force Grise pour demain</h1>
+        <p class="hero-subtitle">Un mouvement citoyen engagé pour la dignité, la justice et la prospérité de toutes les Congolaises et de tous les Congolais.</p>
+        <div class="hero-actions">
+          <a class="btn btn-pink" href="#adherer">Adhérer maintenant</a>
+          <button type="button" class="play-btn" id="play-btn" aria-label="Voir la vidéo de campagne">
+            <span class="play-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Mission & Vision — 3 photo cards -->
+    <section class="section mission" id="mission" data-reveal>
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow">Notre boussole</p>
+          <h2>Mission &amp; Vision</h2>
+          <p class="section-lead">Trois piliers pour unir Kinshasa et toute la nation autour d’un projet clair, photographié sur le terrain.</p>
+        </div>
+        <div class="photo-cards">
+          <article class="photo-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=800&q=80" alt="Rassemblement populaire" width="800" height="560" loading="lazy" />
+            <div class="photo-card-body">
+              <h3>Mobiliser le peuple</h3>
+              <p>Des meetings de proximité aux forums jeunesse, Force Grise écoute et rassemble les voix de Kinshasa.</p>
+            </div>
+          </article>
+          <article class="photo-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80" alt="Direction du parti" width="800" height="560" loading="lazy" />
+            <div class="photo-card-body">
+              <h3>Diriger avec sérieux</h3>
+              <p>Une équipe de cadres engagés, formés et responsables, au service d’une République digne.</p>
+            </div>
+          </article>
+          <article class="photo-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Partenariat et unité" width="800" height="560" loading="lazy" />
+            <div class="photo-card-body">
+              <h3>Unir pour bâtir</h3>
+              <p>Alliances citoyennes, dialogue social et coopération pour des résultats concrets sur le terrain.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contribute -->
+    <section class="section contribute" id="contribuer" data-reveal>
+      <div class="container contribute-grid">
+        <div class="donate-panel">
+          <p class="eyebrow">Soutenir</p>
+          <h2>Contribuez à la campagne</h2>
+          <p class="section-lead">Chaque franc compte pour financer les caravanes, les tracts et les réunions de section à Kinshasa.</p>
+          <div class="amount-pills" role="group" aria-label="Montants de don">
+            <button type="button" class="amount-pill is-active" data-amount="5000">5 000 FC</button>
+            <button type="button" class="amount-pill" data-amount="10000">10 000 FC</button>
+            <button type="button" class="amount-pill" data-amount="25000">25 000 FC</button>
+            <button type="button" class="amount-pill" data-amount="50000">50 000 FC</button>
+            <button type="button" class="amount-pill" data-amount="custom">Autre</button>
+          </div>
+          <div class="custom-amount" id="custom-amount" hidden>
+            <label for="custom-input">Montant (FC)</label>
+            <input type="number" id="custom-input" min="1000" step="500" placeholder="Ex. 15 000" />
+          </div>
+          <a class="btn btn-pink btn-wide" href="#adherer" id="donate-cta">Faire un don — 5 000 FC</a>
+          <p class="donate-note">Paiement sécurisé · Reçu disponible sur demande</p>
+        </div>
+        <div class="contrib-cards">
+          <article class="contrib-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=900&q=80" alt="Manifeste du parti" width="900" height="520" loading="lazy" />
+            <div class="contrib-card-body">
+              <h3>Lire le manifeste</h3>
+              <p>Notre feuille de route pour Kinshasa et les provinces : institutions, emploi, sécurité.</p>
+              <a href="#ideologie" class="text-link">Découvrir →</a>
+            </div>
+          </article>
+          <article class="contrib-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=900&q=80" alt="Volontaires sur le terrain" width="900" height="520" loading="lazy" />
+            <div class="contrib-card-body">
+              <h3>Devenir volontaire</h3>
+              <p>Rejoignez les équipes de terrain : porte-à-porte, événements et communication digitale.</p>
+              <a href="#rejoindre" class="text-link">S’inscrire →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Meet the Leader -->
+    <section class="section leader" id="leader" data-reveal>
+      <div class="container leader-grid">
+        <div class="leader-photo">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=80" alt="Portrait du président de Force Grise" width="900" height="1100" loading="lazy" />
+          <div class="leader-badge">Président · Force Grise</div>
+        </div>
+        <div class="leader-bio">
+          <p class="eyebrow">Rencontrez la direction</p>
+          <h2>Une voix claire pour Kinshasa</h2>
+          <p>Engagé depuis plus de quinze ans dans la vie associative et politique de la capitale, le président de Force Grise porte une vision pragmatique : institutions fiables, jeunesse formée, économie qui crée des emplois.</p>
+          <p>Né et formé à Kinshasa, il a bâti des ponts entre quartiers, universités et acteurs économiques pour faire de Force Grise un mouvement ancré dans le réel.</p>
+          <blockquote>« La politique n’est pas un spectacle : c’est un service. Force Grise est née pour rendre ce service digne. »</blockquote>
+          <div class="counters" aria-label="Chiffres clés">
+            <div class="counter">
+              <span class="counter-value" data-target="12500">0</span>
+              <span class="counter-label">Adhérents</span>
+            </div>
+            <div class="counter">
+              <span class="counter-value" data-target="48">0</span>
+              <span class="counter-label">Sections</span>
+            </div>
+            <div class="counter">
+              <span class="counter-value" data-target="26">0</span>
+              <span class="counter-label">Provinces</span>
+            </div>
+            <div class="counter">
+              <span class="counter-value" data-target="320">0</span>
+              <span class="counter-label">Meetings</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Ideology -->
+    <section class="section ideology" id="ideologie" data-reveal>
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow">Nos valeurs</p>
+          <h2>Idéologie Force Grise</h2>
+          <p class="section-lead">Trois convictions qui guident chaque décision, chaque meeting, chaque engagement de terrain.</p>
+        </div>
+        <div class="ideology-grid">
+          <article class="ideology-card" style="--ideo-img: url('https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=900&q=80')" data-reveal>
+            <div class="ideology-overlay">
+              <h3>Justice sociale</h3>
+              <p>Égalité d’accès aux services publics, lutte contre la corruption et protection des plus vulnérables.</p>
+            </div>
+          </article>
+          <article class="ideology-card" style="--ideo-img: url('https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=900&q=80')" data-reveal>
+            <div class="ideology-overlay">
+              <h3>Souveraineté</h3>
+              <p>Défendre les intérêts stratégiques de la RDC et valoriser nos ressources pour le peuple congolais.</p>
+            </div>
+          </article>
+          <article class="ideology-card" style="--ideo-img: url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=80')" data-reveal>
+            <div class="ideology-overlay">
+              <h3>Progrès partagé</h3>
+              <p>Emploi, éducation et infrastructures pour que Kinshasa inspire toute la République.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Events -->
+    <section class="section events" id="evenements" data-reveal>
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow">Agenda</p>
+          <h2>Prochains événements</h2>
+          <p class="section-lead">Retrouvez Force Grise sur le terrain à Kinshasa et dans les provinces.</p>
+        </div>
+        <div class="events-list">
+          <article class="event-row" data-reveal>
+            <div class="event-date-badge">
+              <span class="day">12</span>
+              <span class="month">Déc</span>
+            </div>
+            <div class="event-thumb">
+              <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=400&q=80" alt="" width="400" height="280" loading="lazy" />
+            </div>
+            <div class="event-info">
+              <h3>Assemblée citoyenne — Limete</h3>
+              <p>Échanges sur l’emploi des jeunes et les services de proximité. Ouvert au public.</p>
+              <p class="event-meta"><span>18h30</span> · Centre culturel Limete, Kinshasa</p>
+            </div>
+            <a class="btn btn-outline" href="#rejoindre">Participer</a>
+          </article>
+          <article class="event-row" data-reveal>
+            <div class="event-date-badge">
+              <span class="day">20</span>
+              <span class="month">Déc</span>
+            </div>
+            <div class="event-thumb">
+              <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=400&q=80" alt="" width="400" height="280" loading="lazy" />
+            </div>
+            <div class="event-info">
+              <h3>Atelier programme — Gombe</h3>
+              <p>Travail collaboratif sur les priorités infrastructures et mobilité urbaine.</p>
+              <p class="event-meta"><span>10h00</span> · Siège Force Grise, Gombe</p>
+            </div>
+            <a class="btn btn-outline" href="#rejoindre">Participer</a>
+          </article>
+          <article class="event-row" data-reveal>
+            <div class="event-date-badge">
+              <span class="day">08</span>
+              <span class="month">Jan</span>
+            </div>
+            <div class="event-thumb">
+              <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=400&q=80" alt="" width="400" height="280" loading="lazy" />
+            </div>
+            <div class="event-info">
+              <h3>Caravane de proximité — Ngaba</h3>
+              <p>Écoute de quartier, distribution d’informations et inscriptions adhérents.</p>
+              <p class="event-meta"><span>15h00</span> · Place du marché Ngaba</p>
+            </div>
+            <a class="btn btn-outline" href="#rejoindre">Participer</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Subscribe banner -->
+    <section class="subscribe" id="rejoindre" data-reveal>
+      <div class="subscribe-bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=1920&q=80" alt="" width="1920" height="600" loading="lazy" />
+        <div class="subscribe-overlay"></div>
+      </div>
+      <div class="container subscribe-inner">
+        <h2>Restez informé·e de la campagne</h2>
+        <p>Recevez les convocations, les actualités et les appels à volontaires de Force Grise à Kinshasa.</p>
+        <form class="subscribe-form" id="subscribe-form" novalidate>
+          <label class="sr-only" for="subscribe-email">Adresse e-mail</label>
+          <input type="email" id="subscribe-email" name="email" required placeholder="votre@email.cd" autocomplete="email" />
+          <button type="submit" class="btn btn-pink">S’abonner</button>
+        </form>
+        <p class="form-status" id="subscribe-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- 10. Testimonials -->
+    <section class="section testimonials" id="temoignages" data-reveal>
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow">Ils témoignent</p>
+          <h2>Voix de Force Grise</h2>
+          <p class="section-lead">Adhérents, volontaires et cadres partagent pourquoi ils ont choisi le mouvement.</p>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial" data-reveal>
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="" width="80" height="80" loading="lazy" />
+            <p>« Enfin un parti qui parle concrètement des routes, des écoles et de la sécurité à Limete. »</p>
+            <cite>Amina K. · Volontaire, Limete</cite>
+          </article>
+          <article class="testimonial" data-reveal>
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="" width="80" height="80" loading="lazy" />
+            <p>« Force Grise m’a donné une place pour contribuer, pas seulement pour applaudir. »</p>
+            <cite>Jean-Paul M. · Section Gombe</cite>
+          </article>
+          <article class="testimonial" data-reveal>
+            <img class="avatar" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80" alt="" width="80" height="80" loading="lazy" />
+            <p>« La direction écoute. Les meetings sont utiles. On avance avec méthode. »</p>
+            <cite>Clarisse N. · Cadre jeunesse</cite>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. News grid -->
+    <section class="section news" id="actualites" data-reveal>
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow">Presse &amp; terrain</p>
+          <h2>Actualités</h2>
+          <p class="section-lead">Ce qui anime Force Grise à Kinshasa et dans le pays.</p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=800&q=80" alt="" width="800" height="500" loading="lazy" />
+            <div class="news-card-body">
+              <time datetime="2026-11-18">18 nov. 2026</time>
+              <h3>Forum jeunesse à Gombe : écouter pour mieux bâtir</h3>
+              <p>Plus de 400 jeunes ont dialogué sur l’emploi, le numérique et la diaspora.</p>
+            </div>
+          </article>
+          <article class="news-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=800&q=80" alt="" width="800" height="500" loading="lazy" />
+            <div class="news-card-body">
+              <time datetime="2026-10-29">29 oct. 2026</time>
+              <h3>Visite de terrain à Ngaliema sur la mobilité</h3>
+              <p>Nos équipes ont documenté les points de congestion et un plan en trois phases.</p>
+            </div>
+          </article>
+          <article class="news-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="" width="800" height="500" loading="lazy" />
+            <div class="news-card-body">
+              <time datetime="2026-09-12">12 sept. 2026</time>
+              <h3>Lancement de la cellule Institutions &amp; transparence</h3>
+              <p>Une équipe pluridisciplinaire pour des propositions concrètes de gouvernance.</p>
+            </div>
+          </article>
+          <article class="news-card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=800&q=80" alt="" width="800" height="500" loading="lazy" />
+            <div class="news-card-body">
+              <time datetime="2026-08-05">5 août 2026</time>
+              <h3>Ouverture de trois nouvelles sections à Kinshasa</h3>
+              <p>Masina, Kalamu et Ngaba accueillent des bureaux de proximité Force Grise.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Adhésion CTA strip -->
+    <section class="section adhesion-cta" id="adherer" data-reveal>
+      <div class="container adhesion-inner">
+        <div>
+          <p class="eyebrow">Adhésion</p>
+          <h2>Rejoignez Force Grise aujourd’hui</h2>
+          <p>Devenez adhérent·e, recevez votre carte et participez aux actions à Kinshasa.</p>
+        </div>
+        <form class="join-form" id="join-form" novalidate>
+          <div class="form-row">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" autocomplete="name" required placeholder="Votre nom" />
+          </div>
+          <div class="form-row">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required placeholder="vous@exemple.cd" />
+          </div>
+          <div class="form-row">
+            <label for="commune">Commune</label>
+            <select id="commune" name="commune" required>
+              <option value="" disabled selected>Choisir</option>
+              <option>Gombe</option>
+              <option>Ngaliema</option>
+              <option>Limete</option>
+              <option>Ngaba</option>
+              <option>Kalamu</option>
+              <option>Masina</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-pink btn-wide">Envoyer ma demande</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. Dark footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo logo-footer" href="#top">
+          <span class="logo-mark" aria-hidden="true">FG</span>
+          <span class="logo-text"><strong>FORCE GRISE</strong></span>
+        </a>
+        <p>Parti politique engagé pour une République digne. Siège · Avenue du Commerce, Gombe, Kinshasa, RDC.</p>
+        <a href="mailto:contact@forcegrise.cd">contact@forcegrise.cd</a>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <a href="#mission">Mission</a>
+        <a href="#contribuer">Contribuer</a>
+        <a href="#leader">Direction</a>
+        <a href="#evenements">Événements</a>
+        <a href="#actualites">Actualités</a>
+        <a href="#adherer">Adhérer</a>
+      </div>
+      <div class="footer-events">
+        <h4>Événements récents</h4>
+        <a class="footer-event" href="#evenements">
+          <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=160&q=80" alt="" width="72" height="56" loading="lazy" />
+          <span>
+            <strong>Assemblée Limete</strong>
+            <small>12 déc. 2026</small>
+          </span>
+        </a>
+        <a class="footer-event" href="#evenements">
+          <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=160&q=80" alt="" width="72" height="56" loading="lazy" />
+          <span>
+            <strong>Atelier Gombe</strong>
+            <small>20 déc. 2026</small>
+          </span>
+        </a>
+        <a class="footer-event" href="#evenements">
+          <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=160&q=80" alt="" width="72" height="56" loading="lazy" />
+          <span>
+            <strong>Caravane Ngaba</strong>
+            <small>8 jan. 2027</small>
+          </span>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="year"></span> Force Grise · Kinshasa. Tous droits réservés.</p>
+        <div class="ticker-social footer-social">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"/></svg></a>
+          <a href="#" aria-label="Twitter / X"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M18.2 2H21l-6.6 7.5L22 22h-6.8l-4.5-6.4L5.3 22H2.5l7-8L2 2h7l4.1 5.8L18.2 2zm-1.2 18h1.9L7.1 4H5.1l11.9 16z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zm5.5-3.3a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="video-modal" id="video-modal" hidden>
+    <div class="video-modal-backdrop" data-close-modal></div>
+    <div class="video-modal-panel" role="dialog" aria-modal="true" aria-label="Vidéo de campagne">
+      <button type="button" class="video-modal-close" data-close-modal aria-label="Fermer">×</button>
+      <div class="video-modal-body">
+        <p>La vidéo de campagne Force Grise sera bientôt disponible. En attendant, rejoignez-nous sur le terrain à Kinshasa.</p>
+        <a class="btn btn-pink" href="#adherer" data-close-modal>Adhérer</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
