@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Force Grise — Mouvement citoyen pour la dignité, la justice et la prospérité en République démocratique du Congo.">
+  <title>Force Grise — Mouvement · Kinshasa, RDC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Force Grise — Accueil">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">Force Grise</span>
+          <span class="brand-tag">Mouvement · RDC</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#causes">Causes</a></li>
+          <li><a href="#equipe">Équipe</a></li>
+          <li><a href="#evenements">Événements</a></li>
+          <li><a href="#actualites">Actualités</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary header-cta" href="#adhesion">Adhérer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- HERO SLIDER -->
+    <section class="hero" id="accueil" aria-labelledby="hero-brand">
+      <div class="hero-slider" data-slider>
+        <div class="hero-slide is-active" data-slide style="--slide-img: url('../assets/img/crowd.jpg')">
+          <div class="hero-slide-bg" aria-hidden="true"></div>
+        </div>
+        <div class="hero-slide" data-slide style="--slide-img: url('../assets/img/africa.jpg')">
+          <div class="hero-slide-bg" aria-hidden="true"></div>
+        </div>
+        <div class="hero-slide" data-slide style="--slide-img: url('../assets/img/speech.jpg')">
+          <div class="hero-slide-bg" aria-hidden="true"></div>
+        </div>
+        <div class="hero-slide" data-slide style="--slide-img: url('../assets/img/community.jpg')">
+          <div class="hero-slide-bg" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow reveal">Kinshasa · République démocratique du Congo</p>
+        <h1 class="hero-brand reveal" id="hero-brand">Force Grise</h1>
+        <p class="hero-lead reveal">Le mouvement qui unit les Congolais pour une République digne, juste et prospère.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#adhesion">Rejoindre le mouvement</a>
+          <a class="btn btn-ghost" href="#causes">Nos causes</a>
+        </div>
+      </div>
+
+      <div class="hero-controls" aria-label="Contrôles du diaporama">
+        <button type="button" class="hero-prev" data-prev aria-label="Diapositive précédente">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="hero-dots" data-dots role="tablist" aria-label="Diapositives"></div>
+        <button type="button" class="hero-next" data-next aria-label="Diapositive suivante">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- CAUSES / PROJECTS -->
+    <section class="section causes" id="causes" aria-labelledby="causes-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">Engagements</p>
+          <h2 id="causes-title" class="section-title">Causes &amp; projets</h2>
+          <p class="section-lead">Des actions concrètes sur le terrain — éducation, santé, emploi et gouvernance — pour transformer la vie des Congolais.</p>
+        </header>
+
+        <div class="causes-grid">
+          <article class="cause-item cause-featured reveal">
+            <img src="../assets/img/youth.jpg" alt="Jeunes en formation" width="800" height="600" loading="lazy">
+            <div class="cause-body">
+              <span class="cause-tag">Éducation</span>
+              <h3>Formation &amp; jeunesse</h3>
+              <p>Programmes d’alphabétisation, bourses et ateliers métiers pour les jeunes de Kinshasa et des provinces.</p>
+              <a class="cause-link" href="#adhesion">Soutenir <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="cause-item reveal">
+            <img src="../assets/img/aid.jpg" alt="Aide humanitaire" width="600" height="400" loading="lazy">
+            <div class="cause-body">
+              <span class="cause-tag">Santé</span>
+              <h3>Accès aux soins</h3>
+              <p>Cliniques mobiles et sensibilisation dans les quartiers prioritaires.</p>
+            </div>
+          </article>
+
+          <article class="cause-item reveal">
+            <img src="../assets/img/business.jpg" alt="Entrepreneuriat local" width="600" height="400" loading="lazy">
+            <div class="cause-body">
+              <span class="cause-tag">Économie</span>
+              <h3>Emploi &amp; entreprises</h3>
+              <p>Accompagnement des PME et coopératives congolaises.</p>
+            </div>
+          </article>
+
+          <article class="cause-item reveal">
+            <img src="../assets/img/hands.jpg" alt="Solidarité communautaire" width="600" height="400" loading="lazy">
+            <div class="cause-body">
+              <span class="cause-tag">Solidarité</span>
+              <h3>Communautés solidaires</h3>
+              <p>Filets sociaux et entraide de proximité dans les communes.</p>
+            </div>
+          </article>
+
+          <article class="cause-item reveal">
+            <img src="../assets/img/meeting.jpg" alt="Réunion citoyenne" width="600" height="400" loading="lazy">
+            <div class="cause-body">
+              <span class="cause-tag">Gouvernance</span>
+              <h3>Institutions crédibles</h3>
+              <p>Transparence, reddition de comptes et participation citoyenne.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="section team" id="equipe" aria-labelledby="team-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">Direction</p>
+          <h2 id="team-title" class="section-title">L’équipe Force Grise</h2>
+          <p class="section-lead">Des femmes et des hommes engagés au service de l’intérêt général, ancrés à Kinshasa et dans les provinces.</p>
+        </header>
+
+        <div class="team-grid">
+          <article class="team-member reveal">
+            <div class="team-photo">
+              <img src="../assets/img/leader.jpg" alt="Portrait direction nationale" width="400" height="480" loading="lazy">
+            </div>
+            <h3>Tony Djunga</h3>
+            <p class="team-role">Président du mouvement</p>
+          </article>
+          <article class="team-member reveal">
+            <div class="team-photo">
+              <img src="../assets/img/woman.jpg" alt="Portrait responsable communication" width="400" height="480" loading="lazy">
+            </div>
+            <h3>Marie Kabongo</h3>
+            <p class="team-role">Communication &amp; médias</p>
+          </article>
+          <article class="team-member reveal">
+            <div class="team-photo">
+              <img src="../assets/img/man.jpg" alt="Portrait secrétaire général" width="400" height="480" loading="lazy">
+            </div>
+            <h3>Jean-Pierre Mbuyi</h3>
+            <p class="team-role">Secrétariat général</p>
+          </article>
+          <article class="team-member reveal">
+            <div class="team-photo">
+              <img src="../assets/img/professional.jpg" alt="Portrait responsable jeunesse" width="400" height="480" loading="lazy">
+            </div>
+            <h3>Grace Ilunga</h3>
+            <p class="team-role">Jeunesse &amp; mobilisation</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="section events" id="evenements" aria-labelledby="events-title">
+      <div class="parallax-strip" aria-hidden="true">
+        <div class="parallax-layer" style="background-image: url('../assets/img/conference.jpg')"></div>
+      </div>
+      <div class="container events-inner">
+        <header class="section-head section-head-light reveal">
+          <p class="section-eyebrow">Agenda</p>
+          <h2 id="events-title" class="section-title">Événements à venir</h2>
+          <p class="section-lead">Rejoignez-nous sur le terrain — meetings, formations et actions solidaires.</p>
+        </header>
+
+        <div class="events-list">
+          <article class="event-row reveal">
+            <div class="event-date">
+              <span class="event-day">12</span>
+              <span class="event-month">Avr</span>
+            </div>
+            <div class="event-photo">
+              <img src="../assets/img/group.jpg" alt="Meeting public" width="200" height="140" loading="lazy">
+            </div>
+            <div class="event-info">
+              <h3>Meeting citoyen — Gombe</h3>
+              <p>Avenue de la Libération · 15h00 · Kinshasa</p>
+            </div>
+            <a class="btn btn-outline-light" href="#adhesion">Participer</a>
+          </article>
+
+          <article class="event-row reveal">
+            <div class="event-date">
+              <span class="event-day">19</span>
+              <span class="event-month">Avr</span>
+            </div>
+            <div class="event-photo">
+              <img src="../assets/img/volunteer.jpg" alt="Journée de bénévolat" width="200" height="140" loading="lazy">
+            </div>
+            <div class="event-info">
+              <h3>Journée solidarité — Limete</h3>
+              <p>Distribution &amp; sensibilisation santé · 09h00</p>
+            </div>
+            <a class="btn btn-outline-light" href="#adhesion">Participer</a>
+          </article>
+
+          <article class="event-row reveal">
+            <div class="event-date">
+              <span class="event-day">26</span>
+              <span class="event-month">Avr</span>
+            </div>
+            <div class="event-photo">
+              <img src="../assets/img/desk.jpg" alt="Atelier formation" width="200" height="140" loading="lazy">
+            </div>
+            <div class="event-info">
+              <h3>Atelier formation militants</h3>
+              <p>Siège Force Grise · 10h00 · Sur inscription</p>
+            </div>
+            <a class="btn btn-outline-light" href="#adhesion">Participer</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DONATION CTA -->
+    <section class="donate" id="soutenir" aria-labelledby="donate-title">
+      <div class="donate-bg" style="background-image: url('../assets/img/handshake.jpg')" aria-hidden="true"></div>
+      <div class="donate-overlay" aria-hidden="true"></div>
+      <div class="container donate-content reveal">
+        <p class="section-eyebrow">Soutien</p>
+        <h2 id="donate-title" class="donate-title">Financez le changement</h2>
+        <p class="donate-lead">Chaque contribution renforce nos actions sur le terrain : formations, cliniques mobiles et campagnes citoyennes.</p>
+        <div class="donate-actions">
+          <a class="btn btn-primary" href="#adhesion">Faire un don</a>
+          <a class="btn btn-ghost" href="#contact">Nous contacter</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG / NEWS -->
+    <section class="section blog" id="actualites" aria-labelledby="blog-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">Presse</p>
+          <h2 id="blog-title" class="section-title">Actualités</h2>
+          <p class="section-lead">Suivez les avancées du mouvement, les prises de parole et les reportages depuis Kinshasa.</p>
+        </header>
+
+        <div class="blog-grid">
+          <article class="blog-card blog-featured reveal">
+            <a href="#" class="blog-link">
+              <div class="blog-img">
+                <img src="../assets/img/news.jpg" alt="Conférence de presse" width="800" height="500" loading="lazy">
+              </div>
+              <div class="blog-body">
+                <time datetime="2026-03-18">18 mars 2026</time>
+                <h3>Lancement de la campagne nationale à Kinshasa</h3>
+                <p>Force Grise a présenté ses priorités pour une République digne et prospère devant militants et partenaires.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="blog-card reveal">
+            <a href="#" class="blog-link">
+              <div class="blog-img">
+                <img src="../assets/img/city.jpg" alt="Kinshasa vue urbaine" width="500" height="320" loading="lazy">
+              </div>
+              <div class="blog-body">
+                <time datetime="2026-03-10">10 mars 2026</time>
+                <h3>Infrastructures urbaines : nos propositions</h3>
+              </div>
+            </a>
+          </article>
+
+          <article class="blog-card reveal">
+            <a href="#" class="blog-link">
+              <div class="blog-img">
+                <img src="../assets/img/friends.jpg" alt="Militants ensemble" width="500" height="320" loading="lazy">
+              </div>
+              <div class="blog-body">
+                <time datetime="2026-03-02">2 mars 2026</time>
+                <h3>Les cellules de quartier s’organisent</h3>
+              </div>
+            </a>
+          </article>
+
+          <article class="blog-card reveal">
+            <a href="#" class="blog-link">
+              <div class="blog-img">
+                <img src="../assets/img/landscape.jpg" alt="Paysage congolais" width="500" height="320" loading="lazy">
+              </div>
+              <div class="blog-body">
+                <time datetime="2026-02-22">22 février 2026</time>
+                <h3>Tour des provinces : première étape</h3>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT + ADHÉSION -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <header class="section-head section-head-left">
+            <p class="section-eyebrow">Nous rejoindre</p>
+            <h2 id="contact-title" class="section-title">Contact &amp; adhésion</h2>
+            <p class="section-lead">Écrivez-nous ou déposez votre demande d’adhésion. Notre secrétariat vous répond sous 48 heures.</p>
+          </header>
+
+          <ul class="contact-details">
+            <li>
+              <span class="contact-label">Adresse</span>
+              <span>Avenue de la Libération, Gombe · Kinshasa, RDC</span>
+            </li>
+            <li>
+              <span class="contact-label">Téléphone</span>
+              <a href="tel:+243810000000">+243 81 000 0000</a>
+            </li>
+            <li>
+              <span class="contact-label">E-mail</span>
+              <a href="mailto:contact@forcegrise.cd">contact@forcegrise.cd</a>
+            </li>
+          </ul>
+
+          <div class="contact-visual">
+            <img src="../assets/img/team.jpg" alt="Équipe Force Grise" width="560" height="360" loading="lazy">
+          </div>
+        </div>
+
+        <div class="contact-forms reveal" id="adhesion">
+          <div class="form-tabs" role="tablist" aria-label="Formulaires">
+            <button type="button" class="form-tab is-active" role="tab" aria-selected="true" data-tab="contact">Message</button>
+            <button type="button" class="form-tab" role="tab" aria-selected="false" data-tab="join">Adhésion</button>
+          </div>
+
+          <form class="form-panel is-active" id="form-contact" data-panel="contact" novalidate>
+            <div class="form-row">
+              <label for="c-name">Nom complet</label>
+              <input type="text" id="c-name" name="name" required autocomplete="name" placeholder="Votre nom">
+            </div>
+            <div class="form-row">
+              <label for="c-email">E-mail</label>
+              <input type="email" id="c-email" name="email" required autocomplete="email" placeholder="vous@exemple.cd">
+            </div>
+            <div class="form-row">
+              <label for="c-msg">Message</label>
+              <textarea id="c-msg" name="message" rows="4" required placeholder="Votre message…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Envoyer</button>
+            <p class="form-status" data-status hidden></p>
+          </form>
+
+          <form class="form-panel" id="form-join" data-panel="join" novalidate hidden>
+            <div class="form-row">
+              <label for="j-name">Nom complet</label>
+              <input type="text" id="j-name" name="name" required autocomplete="name" placeholder="Votre nom">
+            </div>
+            <div class="form-row two-col">
+              <div>
+                <label for="j-email">E-mail</label>
+                <input type="email" id="j-email" name="email" required autocomplete="email" placeholder="vous@exemple.cd">
+              </div>
+              <div>
+                <label for="j-phone">Téléphone</label>
+                <input type="tel" id="j-phone" name="phone" autocomplete="tel" placeholder="+243 …">
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="j-city">Ville / commune</label>
+              <input type="text" id="j-city" name="city" required placeholder="Kinshasa, Gombe…">
+            </div>
+            <div class="form-row">
+              <label for="j-motivation">Motivation</label>
+              <textarea id="j-motivation" name="motivation" rows="3" placeholder="Pourquoi rejoindre Force Grise ?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Demander l’adhésion</button>
+            <p class="form-status" data-status hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#top">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">
+            <span class="brand-name">Force Grise</span>
+            <span class="brand-tag">Parti politique · RDC</span>
+          </span>
+        </a>
+        <p>Une force calme pour une République digne, juste et prospère.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Pied de page">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="#causes">Causes</a></li>
+          <li><a href="#equipe">Équipe</a></li>
+          <li><a href="#evenements">Événements</a></li>
+          <li><a href="#actualites">Actualités</a></li>
+          <li><a href="#adhesion">Adhérer</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>Avenue de la Libération, Gombe<br>Kinshasa, RDC</p>
+        <p><a href="mailto:contact@forcegrise.cd">contact@forcegrise.cd</a></p>
+        <p><a href="tel:+243810000000">+243 81 000 0000</a></p>
+      </div>
+
+      <div class="footer-visual">
+        <img src="../assets/img/city.jpg" alt="" width="320" height="200" loading="lazy">
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span data-year>2026</span> Force Grise. Tous droits réservés.</p>
+        <ul class="footer-social" aria-label="Réseaux sociaux">
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="X">X</a></li>
+          <li><a href="#" aria-label="YouTube">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

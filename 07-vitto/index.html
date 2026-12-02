@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Force Grise — Parti politique congolais. Campagne pour la dignité, la justice et la prospérité. Kinshasa, RDC.">
+  <title>Force Grise — Campagne · Kinshasa, RDC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- 1. Utility bar -->
+  <div class="utility-bar" role="complementary" aria-label="Coordonnées">
+    <div class="container utility-inner">
+      <ul class="utility-meta">
+        <li>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Avenue de la Libération, Gombe · Kinshasa</span>
+        </li>
+        <li class="utility-hide-sm">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:contact@forcegrise.cd">contact@forcegrise.cd</a>
+        </li>
+        <li>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <a href="tel:+243810000000">+243 81 000 0000</a>
+        </li>
+      </ul>
+      <div class="utility-aside">
+        <span class="utility-badge">Campagne 2026</span>
+        <ul class="utility-social" aria-label="Réseaux sociaux">
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="X / Twitter">X</a></li>
+          <li><a href="#" aria-label="YouTube">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Header sticky -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Force Grise — Accueil">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">Force Grise</span>
+          <span class="brand-tag">Parti politique · RDC</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#manifeste">Manifeste</a></li>
+          <li><a href="#programme">Programme</a></li>
+          <li><a href="#soutenir">Soutenir</a></li>
+          <li><a href="#volontaires">Volontaires</a></li>
+          <li><a href="#agenda">Agenda</a></li>
+          <li><a href="#actualites">Actualités</a></li>
+        </ul>
+        <a class="btn btn-gold header-cta" href="#adhesion">Adhérer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- 3. Hero full-bleed -->
+    <section class="hero" id="accueil" aria-labelledby="hero-brand">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="../assets/img/crowd.jpg"
+          alt=""
+          width="1600"
+          height="900"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow" data-reveal>Kinshasa · République démocratique du Congo</p>
+        <h1 class="hero-brand" id="hero-brand" data-reveal>Force Grise</h1>
+        <p class="hero-lead" data-reveal>Une force calme pour une République digne, juste et prospère. Ensemble, bâtissons l’avenir depuis Kinshasa.</p>
+        <div class="hero-actions" data-reveal>
+          <a class="btn btn-gold" href="#adhesion">Rejoindre le mouvement</a>
+          <a class="btn btn-ghost" href="#programme">Découvrir le programme</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Countdown strip -->
+    <section class="countdown-strip" id="prochain-evenement" aria-labelledby="countdown-title" data-event-date="2026-06-15T09:00:00+01:00">
+      <div class="container countdown-inner">
+        <div class="countdown-copy">
+          <p class="countdown-label">Prochain grand rendez-vous</p>
+          <h2 class="countdown-title" id="countdown-title">Forum citoyen de Kinshasa</h2>
+          <p class="countdown-meta">15 juin 2026 · Place de la Gare · 09 h 00</p>
+        </div>
+        <div class="countdown-timer" role="timer" aria-live="polite" aria-atomic="true">
+          <div class="countdown-unit">
+            <span class="countdown-value" data-days>00</span>
+            <span class="countdown-unit-label">Jours</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" data-hours>00</span>
+            <span class="countdown-unit-label">Heures</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" data-minutes>00</span>
+            <span class="countdown-unit-label">Minutes</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" data-seconds>00</span>
+            <span class="countdown-unit-label">Secondes</span>
+          </div>
+        </div>
+        <a class="btn btn-outline-light countdown-cta" href="#agenda">Voir l’agenda</a>
+      </div>
+    </section>
+
+    <!-- 5. Manifeste split -->
+    <section class="section manifeste" id="manifeste" aria-labelledby="manifeste-title">
+      <div class="container manifeste-grid">
+        <div class="manifeste-copy" data-reveal>
+          <p class="section-eyebrow">Notre manifeste</p>
+          <h2 class="section-title" id="manifeste-title">Servir avant de gouverner</h2>
+          <span class="gold-rule" aria-hidden="true"></span>
+          <p class="section-lead">Force Grise rassemble des citoyennes et citoyens déterminés à remettre l’intérêt général au centre de la vie publique — avec méthode, éthique et lucidité.</p>
+          <ul class="manifeste-points">
+            <li>
+              <strong>Dignité</strong>
+              <span>Chaque Congolais digne de confiance, de protection et d’opportunités.</span>
+            </li>
+            <li>
+              <strong>Justice</strong>
+              <span>Institutions impartiales, lutte contre l’impunité, égalité devant la loi.</span>
+            </li>
+            <li>
+              <strong>Prospérité</strong>
+              <span>Économie productive, emplois décents, infrastructures au service du peuple.</span>
+            </li>
+          </ul>
+          <a class="text-link" href="#programme">Lire le programme complet</a>
+        </div>
+        <figure class="manifeste-media" data-reveal>
+          <img
+            src="../assets/img/speech.jpg"
+            alt="Discours lors d’un rassemblement Force Grise"
+            width="720"
+            height="900"
+            loading="lazy"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!-- 6. Programme — 4 image panels -->
+    <section class="section programme" id="programme" aria-labelledby="programme-title">
+      <div class="container">
+        <header class="section-head section-head-center" data-reveal>
+          <p class="section-eyebrow">Programme</p>
+          <h2 class="section-title" id="programme-title">Quatre piliers pour la RDC</h2>
+          <span class="gold-rule gold-rule-center" aria-hidden="true"></span>
+          <p class="section-lead">Des engagements concrets, mesurables, ancrés dans la réalité congolaise.</p>
+        </header>
+
+        <div class="programme-panels">
+          <article class="programme-panel" data-reveal>
+            <img src="../assets/img/youth.jpg" alt="" width="480" height="640" loading="lazy">
+            <div class="programme-panel-overlay">
+              <span class="programme-num">01</span>
+              <h3>Jeunesse &amp; éducation</h3>
+              <p>Écoles digues, formation professionnelle, insertion des jeunes diplômés.</p>
+            </div>
+          </article>
+          <article class="programme-panel" data-reveal>
+            <img src="../assets/img/aid.jpg" alt="" width="480" height="640" loading="lazy">
+            <div class="programme-panel-overlay">
+              <span class="programme-num">02</span>
+              <h3>Santé pour tous</h3>
+              <p>Centres de santé de proximité, médicaments essentiels, prévention.</p>
+            </div>
+          </article>
+          <article class="programme-panel" data-reveal>
+            <img src="../assets/img/business.jpg" alt="" width="480" height="640" loading="lazy">
+            <div class="programme-panel-overlay">
+              <span class="programme-num">03</span>
+              <h3>Économie locale</h3>
+              <p>Soutien aux PME, agriculture moderne, filières industrielles nationales.</p>
+            </div>
+          </article>
+          <article class="programme-panel" data-reveal>
+            <img src="../assets/img/city.jpg" alt="" width="480" height="640" loading="lazy">
+            <div class="programme-panel-overlay">
+              <span class="programme-num">04</span>
+              <h3>Infrastructures</h3>
+              <p>Routes, électricité, eau potable — Kinshasa et les provinces reliées.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Donation progress -->
+    <section class="section donation" id="soutenir" aria-labelledby="donation-title">
+      <div class="container donation-layout">
+        <div class="donation-copy" data-reveal>
+          <p class="section-eyebrow">Campagne de soutien</p>
+          <h2 class="section-title" id="donation-title">Financer la mobilisation citoyenne</h2>
+          <span class="gold-rule" aria-hidden="true"></span>
+          <p class="section-lead">Chaque contribution — grande ou petite — permet d’organiser des forums, d’imprimer des programmes et d’accompagner les volontaires sur le terrain. Montants affichés à titre illustratif (UI).</p>
+          <a class="btn btn-gold" href="#adhesion">Soutenir Force Grise</a>
+        </div>
+
+        <div class="donation-visual" data-reveal aria-labelledby="donation-progress-label">
+          <p class="donation-progress-label" id="donation-progress-label">Objectif de campagne</p>
+          <div class="donation-amounts">
+            <div>
+              <span class="donation-amount-label">Collecté</span>
+              <strong class="donation-amount">87&nbsp;500&nbsp;000&nbsp;FC</strong>
+            </div>
+            <div class="donation-amounts-right">
+              <span class="donation-amount-label">Objectif</span>
+              <strong class="donation-amount donation-amount-goal">150&nbsp;000&nbsp;000&nbsp;FC</strong>
+            </div>
+          </div>
+          <div
+            class="donation-bar"
+            role="progressbar"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="58"
+            aria-label="Progression des dons : 58 pour cent"
+          >
+            <div class="donation-bar-fill" style="--progress: 58%"></div>
+          </div>
+          <p class="donation-percent"><strong>58&nbsp;%</strong> de l’objectif atteint · 1&nbsp;248 contributeurs</p>
+          <ul class="donation-tiers" aria-label="Niveaux de contribution illustratifs">
+            <li><span>5&nbsp;000 FC</span> Sympathisant</li>
+            <li><span>25&nbsp;000 FC</span> Militant</li>
+            <li><span>100&nbsp;000 FC</span> Ambassadeur</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Volunteers grid -->
+    <section class="section volunteers" id="volontaires" aria-labelledby="volontaires-title">
+      <div class="container">
+        <header class="section-head section-head-center" data-reveal>
+          <p class="section-eyebrow">Équipe de terrain</p>
+          <h2 class="section-title" id="volontaires-title">Volontaires Force Grise</h2>
+          <span class="gold-rule gold-rule-center" aria-hidden="true"></span>
+          <p class="section-lead">Des visages, des quartiers, une même exigence : servir Kinshasa et la nation.</p>
+        </header>
+
+        <ul class="volunteers-grid">
+          <li class="volunteer" data-reveal>
+            <img src="../assets/img/woman.jpg" alt="Portrait de Grâce Mbombo" width="400" height="480" loading="lazy">
+            <div class="volunteer-meta">
+              <h3>Grâce Mbombo</h3>
+              <p>Coordination Gombe</p>
+            </div>
+          </li>
+          <li class="volunteer" data-reveal>
+            <img src="../assets/img/man.jpg" alt="Portrait de Jean-Paul Kasongo" width="400" height="480" loading="lazy">
+            <div class="volunteer-meta">
+              <h3>Jean-Paul Kasongo</h3>
+              <p>Mobilisation jeunesse</p>
+            </div>
+          </li>
+          <li class="volunteer" data-reveal>
+            <img src="../assets/img/professional.jpg" alt="Portrait de Amina Ndaya" width="400" height="480" loading="lazy">
+            <div class="volunteer-meta">
+              <h3>Amina Ndaya</h3>
+              <p>Relations communautés</p>
+            </div>
+          </li>
+          <li class="volunteer" data-reveal>
+            <img src="../assets/img/leader.jpg" alt="Portrait de Patrick Ilunga" width="400" height="480" loading="lazy">
+            <div class="volunteer-meta">
+              <h3>Patrick Ilunga</h3>
+              <p>Organisation terrain</p>
+            </div>
+          </li>
+          <li class="volunteer" data-reveal>
+            <img src="../assets/img/volunteer.jpg" alt="Portrait de Sarah Mwamba" width="400" height="480" loading="lazy">
+            <div class="volunteer-meta">
+              <h3>Sarah Mwamba</h3>
+              <p>Logistique événements</p>
+            </div>
+          </li>
+          <li class="volunteer" data-reveal>
+            <img src="../assets/img/friends.jpg" alt="Portrait de David Tshibangu" width="400" height="480" loading="lazy">
+            <div class="volunteer-meta">
+              <h3>David Tshibangu</h3>
+              <p>Communication digitale</p>
+            </div>
+          </li>
+        </ul>
+
+        <p class="volunteers-cta" data-reveal>
+          <a class="btn btn-navy" href="#adhesion">Devenir volontaire</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 9. Events -->
+    <section class="section events" id="agenda" aria-labelledby="agenda-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="section-eyebrow">Agenda</p>
+          <h2 class="section-title" id="agenda-title">Prochains événements</h2>
+          <span class="gold-rule" aria-hidden="true"></span>
+        </header>
+
+        <div class="events-grid">
+          <article class="event-card" data-reveal>
+            <div class="event-img">
+              <img src="../assets/img/meeting.jpg" alt="" width="560" height="360" loading="lazy">
+              <time class="event-date" datetime="2026-04-12">12 Avr</time>
+            </div>
+            <div class="event-body">
+              <h3>Assemblée de quartier — Lingwala</h3>
+              <p class="event-meta">Centre culturel · 15 h 00</p>
+              <p>Écoute des habitants, présentation du programme local et inscription des volontaires.</p>
+            </div>
+          </article>
+          <article class="event-card" data-reveal>
+            <div class="event-img">
+              <img src="../assets/img/conference.jpg" alt="" width="560" height="360" loading="lazy">
+              <time class="event-date" datetime="2026-05-03">03 Mai</time>
+            </div>
+            <div class="event-body">
+              <h3>Conférence économique</h3>
+              <p class="event-meta">Hôtel Memling · 10 h 00</p>
+              <p>Entrepreneurs, agriculteurs et experts discutent des leviers de croissance pour Kinshasa.</p>
+            </div>
+          </article>
+          <article class="event-card" data-reveal>
+            <div class="event-img">
+              <img src="../assets/img/community.jpg" alt="" width="560" height="360" loading="lazy">
+              <time class="event-date" datetime="2026-05-20">20 Mai</time>
+            </div>
+            <div class="event-body">
+              <h3>Journée santé communautaire</h3>
+              <p class="event-meta">Marché de la Liberté · 08 h 00</p>
+              <p>Dépistages gratuits, sensibilisation et rencontre avec les équipes Force Grise.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. News -->
+    <section class="section news" id="actualites" aria-labelledby="news-title">
+      <div class="container">
+        <header class="section-head section-head-row" data-reveal>
+          <div>
+            <p class="section-eyebrow">Actualités</p>
+            <h2 class="section-title" id="news-title">Dernières nouvelles</h2>
+            <span class="gold-rule" aria-hidden="true"></span>
+          </div>
+        </header>
+
+        <div class="news-grid">
+          <article class="news-featured" data-reveal>
+            <img src="../assets/img/handshake.jpg" alt="" width="800" height="520" loading="lazy">
+            <div class="news-featured-body">
+              <time datetime="2026-03-18">18 mars 2026</time>
+              <h3><a href="#">Alliance citoyenne pour l’emploi des jeunes à Kinshasa</a></h3>
+              <p>Force Grise signe un partenariat avec des associations de formation professionnelle pour accélérer l’insertion.</p>
+            </div>
+          </article>
+          <div class="news-list">
+            <article class="news-item" data-reveal>
+              <img src="../assets/img/desk.jpg" alt="" width="200" height="140" loading="lazy">
+              <div>
+                <time datetime="2026-03-10">10 mars 2026</time>
+                <h3><a href="#">Publication du livret programme — édition Kinshasa</a></h3>
+              </div>
+            </article>
+            <article class="news-item" data-reveal>
+              <img src="../assets/img/team.jpg" alt="" width="200" height="140" loading="lazy">
+              <div>
+                <time datetime="2026-03-02">2 mars 2026</time>
+                <h3><a href="#">Formation des coordinateurs de terrain dans six communes</a></h3>
+              </div>
+            </article>
+            <article class="news-item" data-reveal>
+              <img src="../assets/img/africa.jpg" alt="" width="200" height="140" loading="lazy">
+              <div>
+                <time datetime="2026-02-22">22 février 2026</time>
+                <h3><a href="#">Vision panafricaine : échanges avec la diaspora</a></h3>
+              </div>
+            </article>
+            <article class="news-item" data-reveal>
+              <img src="../assets/img/news.jpg" alt="" width="200" height="140" loading="lazy">
+              <div>
+                <time datetime="2026-02-14">14 février 2026</time>
+                <h3><a href="#">Point presse : priorité à l’eau potable à Ndjili</a></h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Adhésion form -->
+    <section class="section adhesion" id="adhesion" aria-labelledby="adhesion-title">
+      <div class="container adhesion-layout">
+        <div class="adhesion-intro" data-reveal>
+          <p class="section-eyebrow">Adhésion</p>
+          <h2 class="section-title" id="adhesion-title">Rejoignez Force Grise</h2>
+          <span class="gold-rule" aria-hidden="true"></span>
+          <p class="section-lead">Adhérez en quelques minutes. Votre engagement compte — militant, volontaire ou simple sympathisant.</p>
+          <ul class="adhesion-benefits">
+            <li>Recevoir les convocations et le programme officiel</li>
+            <li>Participer aux assemblées de quartier</li>
+            <li>Soutenir la campagne de terrain à Kinshasa</li>
+          </ul>
+          <figure class="adhesion-aside-img">
+            <img src="../assets/img/hands.jpg" alt="Mains unies en signe de solidarité" width="560" height="360" loading="lazy">
+          </figure>
+        </div>
+
+        <form class="adhesion-form" id="adhesion-form" data-reveal novalidate>
+          <p class="form-note" id="form-status" role="status" aria-live="polite" hidden></p>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="prenom">Prénom <span aria-hidden="true">*</span></label>
+              <input type="text" id="prenom" name="prenom" autocomplete="given-name" required>
+            </div>
+            <div class="form-field">
+              <label for="nom">Nom <span aria-hidden="true">*</span></label>
+              <input type="text" id="nom" name="nom" autocomplete="family-name" required>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="email">E-mail <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" name="telephone" autocomplete="tel" placeholder="+243 …">
+          </div>
+
+          <div class="form-field">
+            <label for="commune">Commune / quartier</label>
+            <input type="text" id="commune" name="commune" autocomplete="address-level2" placeholder="Ex. Gombe, Limete…">
+          </div>
+
+          <fieldset class="form-fieldset">
+            <legend>Je souhaite</legend>
+            <div class="form-radios">
+              <label class="radio-pill">
+                <input type="radio" name="intention" value="adherent" checked>
+                <span>Adhérer</span>
+              </label>
+              <label class="radio-pill">
+                <input type="radio" name="intention" value="volontaire">
+                <span>Devenir volontaire</span>
+              </label>
+              <label class="radio-pill">
+                <input type="radio" name="intention" value="soutien">
+                <span>Soutenir</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-field">
+            <label for="message">Message (optionnel)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Votre motivation ou question…"></textarea>
+          </div>
+
+          <label class="form-check">
+            <input type="checkbox" id="consent" name="consent" required>
+            <span>J’accepte d’être contacté·e par Force Grise dans le cadre de cette campagne. <span aria-hidden="true">*</span></span>
+          </label>
+
+          <button class="btn btn-gold btn-block" type="submit">Envoyer ma demande</button>
+          <p class="form-legal">Champs marqués * obligatoires. Démonstration front-end — aucune donnée n’est envoyée à un serveur.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#accueil">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">
+            <span class="brand-name">Force Grise</span>
+            <span class="brand-tag">Parti politique · RDC</span>
+          </span>
+        </a>
+        <p>Une force calme pour une République digne, juste et prospère. Siège de campagne — Kinshasa.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Liens pied de page">
+        <h2 class="footer-heading">Navigation</h2>
+        <ul>
+          <li><a href="#manifeste">Manifeste</a></li>
+          <li><a href="#programme">Programme</a></li>
+          <li><a href="#soutenir">Soutenir</a></li>
+          <li><a href="#volontaires">Volontaires</a></li>
+          <li><a href="#agenda">Agenda</a></li>
+          <li><a href="#actualites">Actualités</a></li>
+          <li><a href="#adhesion">Adhérer</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-contact">
+        <h2 class="footer-heading">Contact</h2>
+        <ul>
+          <li>Avenue de la Libération, Gombe</li>
+          <li>Kinshasa, RDC</li>
+          <li><a href="mailto:contact@forcegrise.cd">contact@forcegrise.cd</a></li>
+          <li><a href="tel:+243810000000">+243 81 000 0000</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-visual">
+        <img src="../assets/img/landscape.jpg" alt="" width="400" height="240" loading="lazy">
+        <p>Kinshasa · Horizons ouverts</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="year">2026</span> Force Grise. Tous droits réservés.</p>
+        <p class="footer-demo">Maquette front-end · Inspiration Vitto · Images locales de démonstration</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
